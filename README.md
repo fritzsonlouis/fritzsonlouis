@@ -4,11 +4,13 @@
 
 In healthcare IT, “I can’t get in” can mean two different things. Sometimes the sign-in fails. Sometimes the application opens and the person can’t do their job. I’m interested in what happens between those two steps and how we can tell when access has gone wrong.
 
-## What should change when someone changes roles?
+## AfterShift · Investigating access after a role change
 
-I built a local access review in Python and SQLite using fictional accounts. In one example, an analyst moves into an auditor role. Both roles can read reports, but only the analyst needs to read individual events. Checking permissions one by one shows exactly what should stay and what needs review.
+An analyst moves into an auditor role. The directory shows the new role, but the reporting service still accepts an export. What would you check before saying data was exposed?
 
-The exercise also checks expired grants, duplicate assignments and failed report delivery. **16 automated tests** cover the review, role changes and retries.
+[**Try the interactive investigation**](https://fritzsonlouis.github.io/aftershift/) &nbsp; · &nbsp; [Python, SQLite and JavaScript source](https://github.com/fritzsonlouis/aftershift) &nbsp; · &nbsp; [Case brief](https://github.com/fritzsonlouis/aftershift/blob/main/CASEBOOK.md)
+
+I built 12 fictional sessions so you can trace a request from sign-in to the application response. Start with **AS-02**, then lower the alert threshold from 4 to 3. Three more sessions enter the queue. Two need escalation. One is just an old bookmark.
 
 ## How I got here
 
