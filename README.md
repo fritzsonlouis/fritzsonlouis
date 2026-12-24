@@ -1,32 +1,27 @@
 <h1 align="center">Fritzson Louis</h1>
-<p align="center"><strong>Cloud security &nbsp; · &nbsp; Identity and access management &nbsp; · &nbsp; Automation</strong></p>
-<p align="center">Healthcare IT support &nbsp; · &nbsp; Orlando, Florida<br>M.S. in Cybersecurity and Privacy &nbsp; · &nbsp; University of Central Florida</p>
+<p align="center"><strong>Healthcare IT &nbsp; · &nbsp; Identity and access management &nbsp; · &nbsp; Cloud security</strong></p>
+<p align="center">M.S. in Cybersecurity and Privacy &nbsp; · &nbsp; University of Central Florida</p>
 
----
+In healthcare IT support, I’ve learned to ask one more question when someone says they can’t sign in. Did the sign-in fail, or did the application open without the access they needed? The answer changes what I check next and who needs to be involved.
 
-In healthcare IT, “I can’t sign in” can mean a few different things. Sometimes the person signed in just fine, but the application won’t let them do their job. That distinction is what interests me most about identity and access management.
+That question follows me into the code I write. I want to know what went in, which rule produced the result, and whether the person looking at it can tell what to do next.
 
-I want to understand how access decisions are made, how to trace them in the logs, and how to give someone the access they need without opening up anything else.
+## Three projects, one way of working
 
-## What I’m working on
+| Start here | Try this | What I learned |
+| --- | --- | --- |
+| [**Python · Validate the input**](https://github.com/fritzsonlouis/scenario-python) | Compare February 29 in 1900 and 2000. Then try a future birthdate. | A date can exist and still be wrong for the form. |
+| [**C++ · Check the rule**](https://github.com/fritzsonlouis/cplusplus) | Count multiples of 3 and 5 from 1 to 15. | Adding the counts gives eight. Checking the overlap gives seven distinct values. |
+| [**JavaScript · Explain the result**](https://github.com/fritzsonlouis/color-tool) | Lighten the sample background by 20% with white text. | An appealing color can make the label harder to read. A contrast measurement makes that visible. |
 
-| Focus | Questions I’m exploring |
-| --- | --- |
-| **Identity** | When someone changes roles, which permissions should follow them and which should expire? |
-| **Cloud security** | What can AWS and Microsoft Entra ID logs tell me about a denied request? |
-| **Python automation** | How can I compare expected permissions with actual access and flag the differences for review? |
+[Project revisions and test commands](https://github.com/fritzsonlouis/fritzsonlouis/blob/main/REVISIONS.md) &nbsp; · &nbsp; [All programming projects](https://github.com/fritzsonlouis/fritzsonlouis/blob/main/ARCHIVE.md)
 
-## Earlier work
+## How this connects to security
 
-My first projects were small enough to test one decision at a time. These are three good places to start.
+When I review a log, I need to know whether the timestamps are comparable. When I count accounts flagged by two rules, I need to know how many appear in both groups. And when someone is trying to recover access, the instructions have to be easy to read.
 
-[**Python · Date validation**](https://github.com/fritzsonlouis/scenario-python)  
-Why does February 29 work in 2000 but fail in 1900?
+Those are the parts of security operations, cloud applications and identity management I keep coming back to. The projects above let me practice each skill with small examples I can test and explain.
 
-[**C++ · Counting multiples**](https://github.com/fritzsonlouis/cplusplus)  
-What happens when the first and last number are both 15?
+## What I’m exploring next
 
-[**JavaScript · Color adjustment**](https://github.com/fritzsonlouis/color-tool)  
-How does the same percentage change a color when you switch from lightening to darkening?
-
-[Browse the full programming archive →](https://github.com/fritzsonlouis/fritzsonlouis/blob/main/ARCHIVE.md)
+How can I use Python to compare expected permissions with actual access after a role change, then give a reviewer enough detail to investigate the difference?

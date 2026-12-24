@@ -8,8 +8,8 @@ I kept these exercises together so it’s easy to follow a topic across projects
 
 | Project | What it covers |
 | --- | --- |
-| [Python exercises](https://github.com/fritzsonlouis/scenario-python) | Date validation and leap-year rules in a Python class. |
-| [C++ exercises](https://github.com/fritzsonlouis/cplusplus) | Counting multiples across an inclusive range, even when the endpoints arrive in reverse order. |
+| [Python exercises](https://github.com/fritzsonlouis/scenario-python) | Calendar checks, birthdate policy, decision rules and regression tests. |
+| [C++ exercises](https://github.com/fritzsonlouis/cplusplus) | Five console programs with range, overlap and input checks. |
 | [C++ console calculator](https://github.com/fritzsonlouis/BMI-calcualtor) | A Visual Studio exercise in reading two measurements, calculating a ratio and branching on the result. |
 | [Triple Double](https://github.com/fritzsonlouis/codewars) | A JavaScript puzzle about finding the same repeated digit in two numbers. |
 | [Updating an array in place](https://github.com/fritzsonlouis/forloops) | A JavaScript loop adds two to each element of a five-number array. |
@@ -20,7 +20,7 @@ I kept these exercises together so it’s easy to follow a topic across projects
 
 | Project | What it covers |
 | --- | --- |
-| [Color adjustment tool](https://github.com/fritzsonlouis/color-tool) | A browser tool for lightening or darkening a hex color and comparing the two swatches. |
+| [Color adjustment tool](https://github.com/fritzsonlouis/color-tool) | A local tool for adjusting backgrounds and checking sample text contrast. |
 | [Passenger counter](https://github.com/fritzsonlouis/Passenger-counter) | A browser counter that saves each group total before resetting for the next group. |
 | [Blackjack hand simulator](https://github.com/fritzsonlouis/Black-Jack) | A JavaScript exercise that tracks cards, a running total and whether the player can draw again. |
 | [Random hand selection](https://github.com/fritzsonlouis/rock-paper-scissor) | A small JavaScript function picks rock, paper or scissors from an array. |
