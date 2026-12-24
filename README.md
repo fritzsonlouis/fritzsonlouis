@@ -1,12 +1,20 @@
 <h1 align="center">Fritzson Louis</h1>
-<p align="center"><strong>Healthcare IT &nbsp; · &nbsp; Identity and access management &nbsp; · &nbsp; Cloud security</strong></p>
-<p align="center">M.S. in Cybersecurity and Privacy &nbsp; · &nbsp; University of Central Florida</p>
+<p align="center"><strong>Identity and access management &nbsp; · &nbsp; Cloud security &nbsp; · &nbsp; Security operations</strong></p>
+<p align="center">Healthcare IT &nbsp; | &nbsp; M.S. in Cybersecurity and Privacy, University of Central Florida</p>
 
-In healthcare IT support, I’ve learned to ask one more question when someone says they can’t sign in. Did the sign-in fail, or did the application open without the access they needed? The answer changes what I check next and who needs to be involved.
+In healthcare IT, “I can’t get in” can mean two different things. Sometimes the sign-in fails. Sometimes the application opens and the person can’t do their job. I’m interested in what happens between those two steps and how we can tell when access has gone wrong.
 
-That question follows me into the code I write. I want to know what went in, which rule produced the result, and whether the person looking at it can tell what to do next.
+## What should change when someone changes roles?
 
-## Three projects, one way of working
+I built a local access review in Python and SQLite using fictional accounts. In one example, an analyst moves into an auditor role. Both roles can read reports, but only the analyst needs to read individual events. Checking permissions one by one shows exactly what should stay and what needs review.
+
+The exercise also checks expired grants, duplicate assignments and failed report delivery. **16 automated tests** cover the review, role changes and retries.
+
+## How I got here
+
+I returned to Valencia College in 2022. Programming and databases taught me how to express a rule in code. Cloud computing made me think about where that rule belongs. At UCF, I studied how to use logs and identity verification research to check whether a control works for the people who depend on it.
+
+## Three programming projects you can run
 
 | Start here | Try this | What I learned |
 | --- | --- | --- |
@@ -16,12 +24,6 @@ That question follows me into the code I write. I want to know what went in, whi
 
 [Project revisions and test commands](https://github.com/fritzsonlouis/fritzsonlouis/blob/main/REVISIONS.md) &nbsp; · &nbsp; [All programming projects](https://github.com/fritzsonlouis/fritzsonlouis/blob/main/ARCHIVE.md)
 
-## How this connects to security
+## Next question
 
-When I review a log, I need to know whether the timestamps are comparable. When I count accounts flagged by two rules, I need to know how many appear in both groups. And when someone is trying to recover access, the instructions have to be easy to read.
-
-Those are the parts of security operations, cloud applications and identity management I keep coming back to. The projects above let me practice each skill with small examples I can test and explain.
-
-## What I’m exploring next
-
-How can I use Python to compare expected permissions with actual access after a role change, then give a reviewer enough detail to investigate the difference?
+How can a reviewer record why access was retained or removed while preserving the original evidence?
