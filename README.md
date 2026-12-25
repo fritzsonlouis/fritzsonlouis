@@ -10,7 +10,7 @@ An analyst moves into an auditor role. The directory shows the new role, but the
 
 [**Try the interactive investigation**](https://fritzsonlouis.github.io/aftershift/) &nbsp; · &nbsp; [Python, SQLite and JavaScript source](https://github.com/fritzsonlouis/aftershift) &nbsp; · &nbsp; [Case brief](https://github.com/fritzsonlouis/aftershift/blob/main/CASEBOOK.md)
 
-I built 12 fictional sessions so you can trace a request from sign-in to the application response. Start with **AS-02**, then lower the alert threshold from 4 to 3. Three more sessions enter the queue. Two need escalation. One is just an old bookmark.
+I built AfterShift around 12 fictional cases. Start with **AS-02** and decide whether to escalate. Then compare **AS-03** and **AS-04**. They earn the same alert score, but the conversations with the account owners tell different stories.
 
 ## How I got here
 
